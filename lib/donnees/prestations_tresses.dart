@@ -1,9 +1,9 @@
 import '../modeles/categorie.dart';
 import '../modeles/prestation.dart';
 
-/// Les 24 prestations de la catégorie « Tresses ».
-/// Les premières photos viennent du fichier Figma, les autres sont des
-/// photos libres de droits Unsplash incluses dans les assets.
+// Les 24 prestations de la catégorie « Tresses ».
+// Les premières photos viennent du fichier Figma, les autres sont des
+// photos libres de droits Unsplash incluses dans les assets.
 const List<Prestation> prestationsTresses = [
   Prestation(
     id: 'tr-01',
