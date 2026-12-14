@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Image du dossier assets avec des coins arrondis (facultatifs).
+// Image du dossier assets avec des coins arrondis (facultatifs).
 class ImageArrondie extends StatelessWidget {
   const ImageArrondie({
     super.key,
@@ -16,7 +16,7 @@ class ImageArrondie extends StatelessWidget {
   final double? hauteur;
   final double arrondi;
 
-  /// Partie de la photo gardée quand elle est recadrée.
+  // Partie de la photo gardée quand elle est recadrée.
   final Alignment alignement;
 
   @override
