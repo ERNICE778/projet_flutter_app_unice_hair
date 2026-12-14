@@ -2,14 +2,14 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Sauvegarde des données sur l'appareil (fichiers locaux, en JSON).
-///
-/// Les listes (comptes, rendez-vous) sont transformées en texte JSON
-/// avec jsonEncode, puis relues avec jsonDecode au démarrage.
+// Sauvegarde des données sur l'appareil (fichiers locaux, en JSON).
+//
+// Les listes (comptes, rendez-vous) sont transformées en texte JSON
+// avec jsonEncode, puis relues avec jsonDecode au démarrage.
 class StockageLocal {
   static late SharedPreferences _preferences;
 
-  /// À appeler une seule fois dans main(), avant runApp().
+  // À appeler une seule fois dans main(), avant runApp().
   static Future<void> initialiser() async {
     _preferences = await SharedPreferences.getInstance();
   }
