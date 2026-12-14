@@ -12,10 +12,10 @@ import 'theme/theme_app.dart';
 class ApplicationUniceHair extends StatelessWidget {
   const ApplicationUniceHair({super.key, required this.estConnectee});
 
-  /// Si une session est enregistrée, on ouvre directement l'accueil.
+  // Si une session est enregistrée, on ouvre directement l'accueil.
   final bool estConnectee;
 
-  /// Largeur maximale de l'application (largeur d'un grand téléphone).
+  // Largeur maximale de l'application (largeur d'un grand téléphone).
   static const double largeurMax = 480;
 
   @override
